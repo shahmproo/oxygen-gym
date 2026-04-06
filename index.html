@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Oxygen Fitness Gym - Push Your Limits</title>
+    <meta name="description" content="Discover The Oxygen Fitness Gym, a premium fitness center with modern equipment, professional trainers, and an energetic environment. Join us and transform your life.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo-link"><img src="download.jpg" alt="The Oxygen Fitness Gym Logo" class="logo-img"></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#location">Location</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#cta" class="nav-btn">Join Now</a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section">
+        <div class="hero-video-container">
+            <!-- Background Video (Represented with a high-end stock video) -->
+            <video autoplay muted loop playsinline webkit-playsinline preload="auto" class="hero-video">
+                <source src="hero-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content container">
+            <h1 class="hero-title animate-up">Push Your Limits at <br><span>The Oxygen Fitness Gym</span></h1>
+            <p class="hero-subtitle animate-up delay-1">Train harder, get stronger, and become the best version of yourself.</p>
+            <div class="hero-btns animate-up delay-2">
+                <a href="#pricing" class="btn btn-primary">Join Now</a>
+                <a href="#pricing" class="btn btn-outline">View Membership</a>
+            </div>
+        </div>
+        <div class="hero-scroll animate-up delay-3">
+            <div class="mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container grid-2">
+            <div class="about-image animate-left">
+                <img src="gym_interior_1.png" alt="Oxygen Fitness Gym Interior">
+                <div class="experience-badge">
+                    <span>10+</span>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+            <div class="about-content animate-right">
+                <span class="section-tag">About The Gym</span>
+                <h2 class="section-title">Elevate Your Fitness Journey</h2>
+                <p class="section-desc">At The Oxygen Fitness Gym, we believe fitness is more than just a workout—it's a lifestyle. Our high-performance environment is designed to inspire results and build a community of like-minded individuals.</p>
+                <ul class="about-highlights">
+                    <li><i class="fa-solid fa-check"></i> Modern High-End Equipment</li>
+                    <li><i class="fa-solid fa-check"></i> Certified Professional Trainers</li>
+                    <li><i class="fa-solid fa-check"></i> Clean and Safe Workout Environment</li>
+                    <li><i class="fa-solid fa-check"></i> Friendly & Supportive Community</li>
+                </ul>
+                <a href="#facilities" class="btn btn-primary" style="margin-top: 2rem;">Discover More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Meet Our Pros</span>
+                <h2 class="section-title">World Class Trainers</h2>
+                <p class="section-subtitle">Our experts are dedicated to helping you achieve your personal fitness goals with personalized guidance and motivation.</p>
+            </div>
+            <div class="trainers-grid grid-3">
+                <!-- Trainer 1 -->
+                <div class="trainer-card animate-up">
+                    <div class="trainer-img">
+                        <img src="trainer_1_strength.png" alt="Trainer 1">
+                        <div class="trainer-social">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Marcus Vane</h3>
+                        <p class="specialty">Strength Training Specialist</p>
+                        <p class="bio">With over 12 years of experience, Marcus focuses on powerlifting and hypertrophy for ultimate results.</p>
+                    </div>
+                </div>
+                <!-- Trainer 2 -->
+                <div class="trainer-card animate-up delay-1">
+                    <div class="trainer-img">
+                        <img src="trainer_2_cardio.png" alt="Trainer 2">
+                        <div class="trainer-social">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Elena Rodriguez</h3>
+                        <p class="specialty">Cardio & Weight Loss Expert</p>
+                        <p class="bio">Elena specializes in HIIT and endurance training designed to boost metabolism and improve cardiovascular health.</p>
+                    </div>
+                </div>
+                <!-- Trainer 3 -->
+                <div class="trainer-card animate-up delay-2">
+                    <div class="trainer-img">
+                        <img src="trainer_3_yoga.png" alt="Trainer 3">
+                        <div class="trainer-social">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Aria Bennett</h3>
+                        <p class="specialty">Yoga & Flexibility Coach</p>
+                        <p class="bio">Aria integrates mindful movement with high-intensity recovery to ensure our members maintain peak athletic performance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Our Facilities</span>
+                <h2 class="section-title">Premium Gym Experience</h2>
+            </div>
+            <div class="facilities-panels-wrapper animate-up">
+                <!-- Panel 1: Weight Training -->
+                <div class="facility-panel">
+                    <img src="gym_weights_area.png" alt="Weight Training Area">
+                    <div class="panel-content">
+                        <h3>Weight Training Area</h3>
+                        <p>State-of-the-art free weights, machines, and power racks for all levels of strength training.</p>
+                    </div>
+                </div>
+                <!-- Panel 2: Cardio Zone -->
+                <div class="facility-panel">
+                    <img src="gym_machines_cardio.png" alt="Cardio Zone">
+                    <div class="panel-content">
+                        <h3>Cardio Zone</h3>
+                        <p>High-end treadmills, ellipticals, and stationary bikes with modern performance tracking technologies.</p>
+                    </div>
+                </div>
+                <!-- Panel 3: Personal Training -->
+                <div class="facility-panel">
+                    <img src="gym_personal_training.png" alt="Personal Training">
+                    <div class="panel-content">
+                        <h3>Personal Training</h3>
+                        <p>One-on-one sessions tailored specifically to your needs, fitness level, and personal health goals.</p>
+                    </div>
+                </div>
+                <!-- Panel 4: Locker Rooms -->
+                <div class="facility-panel">
+                    <img src="gym_locker_room.png" alt="Locker Rooms">
+                    <div class="panel-content">
+                        <h3>Locker Rooms</h3>
+                        <p>Spacious, secure lockers with private showers and premium amenities for a comfortable post-workout experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Perfect Plans</span>
+                <h2 class="section-title">Membership Options</h2>
+            </div>
+            <div class="pricing-grid grid-3">
+                <div class="pricing-card animate-up">
+                    <div class="plan-header">
+                        <h3>Basic</h3>
+                        <div class="price">$29<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i> Access to all Cardio</li>
+                        <li><i class="fa-solid fa-check"></i> Weight Training Area</li>
+                        <li><i class="fa-solid fa-check"></i> Locker Room Access</li>
+                        <li><i class="fa-solid fa-xmark"></i> Personal Trainer</li>
+                        <li><i class="fa-solid fa-xmark"></i> Nutrition Support</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline full-width">Join Now</a>
+                </div>
+                <!-- Popular Plan -->
+                <div class="pricing-card popular animate-up delay-1">
+                    <div class="plan-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3>Standard</h3>
+                        <div class="price">$49<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i> All Basic Features</li>
+                        <li><i class="fa-solid fa-check"></i> Group Classes</li>
+                        <li><i class="fa-solid fa-check"></i> 2 PT Sessions / Mo</li>
+                        <li><i class="fa-solid fa-check"></i> Guest Pass (1/mo)</li>
+                        <li><i class="fa-solid fa-xmark"></i> Diet Planning</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary full-width">Join Now</a>
+                </div>
+                <div class="pricing-card animate-up delay-2">
+                    <div class="plan-header">
+                        <h3>Premium</h3>
+                        <div class="price">$89<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i> All Standard Features</li>
+                        <li><i class="fa-solid fa-check"></i> Unlimited PT Sessions</li>
+                        <li><i class="fa-solid fa-check"></i> Personalized Nutrition</li>
+                        <li><i class="fa-solid fa-check"></i> VIP Locker & Sauna</li>
+                        <li><i class="fa-solid fa-check"></i> Free Apparel</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline full-width">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Look Around</span>
+                <h2 class="section-title">Our Gym Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item animate-up"><img src="gym_workout_session.png" alt="Workout"><div class="gallery-overlay"><i class="fa-solid fa-maximize"></i></div></div>
+                <div class="gallery-item animate-up delay-1"><img src="gym_interior_1.png" alt="Interior"><div class="gallery-overlay"><i class="fa-solid fa-maximize"></i></div></div>
+                <div class="gallery-item animate-up delay-2"><img src="gym_weights_area.png" alt="Equipment"><div class="gallery-overlay"><i class="fa-solid fa-maximize"></i></div></div>
+                <div class="gallery-item animate-up"><img src="gym_machines_cardio.png" alt="Training"><div class="gallery-overlay"><i class="fa-solid fa-maximize"></i></div></div>
+                <div class="gallery-item animate-up delay-1"><img src="gym_locker_room.png" alt="Session"><div class="gallery-overlay"><i class="fa-solid fa-maximize"></i></div></div>
+                <div class="gallery-item animate-up delay-2"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800" alt="Aesthetics"><div class="gallery-overlay"><i class="fa-solid fa-maximize"></i></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Slider -->
+    <section id="testimonials" class="section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Success Stories</span>
+                <h2 class="section-title">What Our Members Say</h2>
+            </div>
+            <div class="testimonial-slider-container">
+                <div class="testimonial-slider" id="testimonial-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testimonial-text">"The Oxygen Fitness Gym has completely changed my perspective on fitness. The environment is so motivating, and the equipment is top-tier. I've never felt stronger."</p>
+                        <div class="member-info">
+                            <img src="https://i.pravatar.cc/150?u=1" alt="Member">
+                            <div>
+                                <h4>Jason Burke</h4>
+                                <p>Member for 2 years</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testimonial-text">"I've been to many gyms, but none have the atmosphere of Oxygen. The trainers actually care about your progress and are always there to help."</p>
+                        <div class="member-info">
+                            <img src="https://i.pravatar.cc/150?u=2" alt="Member">
+                            <div>
+                                <h4>Sarah Williams</h4>
+                                <p>Member for 6 months</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Best investment I've made for my health. The facilities are always clean, and the community is incredibly welcoming. Highly recommend!"</p>
+                        <div class="member-info">
+                            <img src="https://i.pravatar.cc/150?u=3" alt="Member">
+                            <div>
+                                <h4>Mike Ross</h4>
+                                <p>Member for 1 year</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="prev-btn" id="prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="next-btn" id="next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="section">
+        <div class="container grid-2 align-center">
+            <div class="location-info animate-left">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Our Location</h2>
+                <ul class="contact-list">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>42C, 1st Floor, Stadium Lane 3, Khayaban-e-Mujahid, Stadium Commercial Area, Phase V, DHA, Karachi, 75500, Pakistan</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Contact Number</h4>
+                            <p>+92 344 2522206</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Mon - Sun: 7:30 AM - 11 PM (Weekly Service)</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="map-container animate-right">
+                <!-- Embedded Google Map pointing to DHA Karachi Stadium Lane -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.5796335198!2d67.06208577546!3d24.810145946808796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33c5df580f12b%3A0xc49b7754d90938e2!2sD.H.A.%20Phase%205%20Stadium%20Commercial%20Area%20Defence%20V%20Defence%20Housing%20Authority%2C%20Karachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1712401500000!5m2!1sen!2s" width="100%" height="400" style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="section">
+        <div class="container">
+            <div class="cta-card animate-up">
+                <h2>Start Your Fitness Journey Today</h2>
+                <p>Don't wait for tomorrow. Join the elite community at The Oxygen Fitness Gym and achieve the results you've always wanted.</p>
+                <a href="#pricing" class="btn btn-primary btn-lg">Become a Member</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo-link"><img src="download.jpg" alt="The Oxygen Fitness Gym Logo" class="logo-img footer-logo"></a>
+                <p>Elevating fitness through expert guidance, cutting-edge facilities, and a supportive community.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#trainers">Our Trainers</a></li>
+                    <li><a href="#pricing">Membership</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get fitness tips and gym updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address">
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Oxygen Fitness Gym. All rights reserved. Designed for Excellence.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
