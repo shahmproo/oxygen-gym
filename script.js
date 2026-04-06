@@ -122,7 +122,23 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 6. Basic Hover Effects for Gallery (Preload/Lazy Load simulation)
+    // 6. Mobile Video Force-Play Fix (For Vercel/Mobile)
+    const hVideo = document.getElementById('hero-video');
+    if (hVideo) {
+        // Try playing immediately
+        hVideo.play().catch(() => {
+            // First interaction plays video if autoplay blocked
+            const playFix = () => {
+                hVideo.play();
+                document.removeEventListener('touchstart', playFix);
+                document.removeEventListener('click', playFix);
+            };
+            document.addEventListener('touchstart', playFix);
+            document.addEventListener('click', playFix);
+        });
+    }
+
+    // 7. Basic Hover Effects for Gallery (Preload/Lazy Load simulation)
     const galleryItems = document.querySelectorAll('.gallery-item');
     galleryItems.forEach(item => {
         item.addEventListener('mouseenter', () => {
